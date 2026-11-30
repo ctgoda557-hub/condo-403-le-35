@@ -322,6 +322,10 @@ for _code, _txt in SMOKE_UNIT.items():
 
 
 
+INSTA = "https://instagram.com/kili_gaud"
+CREDIT = {"en": "Designed by Kiliam", "zh": "设计：Kiliam", "hi": "डिज़ाइन: Kiliam", "es": "Diseñado por Kiliam", "fr": "Conçu par Kiliam"}
+
+
 def esc(s):
     return html.escape(s, quote=True)
 
@@ -363,7 +367,7 @@ def top(code, topic, base, brand=True):
 
 def footer(code):
     u = UI[code]
-    return f'<footer class="foot">Merci &nbsp;·&nbsp; Thank you &nbsp;·&nbsp; Gracias<br><span>{esc(u["managed"])}</span></footer>\n</body>\n</html>\n'
+    return f'<footer class="foot">Merci &nbsp;·&nbsp; Thank you &nbsp;·&nbsp; Gracias<br><span>{esc(u["managed"])}</span><br><span>{CREDIT[code]} · <a href="{INSTA}" target="_blank" rel="noopener">Instagram @kili_gaud</a></span></footer>\n</body>\n</html>\n'
 
 
 def render_root():
@@ -387,7 +391,7 @@ def render_root():
 <p class="url"><code>{esc(SITE_URL)}</code></p>
 </div>
 </section>
-<footer class="foot">Managed by Riviera Management · Administración de condominios<br><span>Condo 403 - Le 35 Résidence urbaine</span></footer>
+<footer class="foot">Managed by Riviera Management · Administración de condominios<br><span>Condo 403 - Le 35 Résidence urbaine</span><br><span>Conçu par Kiliam · <a href="{INSTA}" target="_blank" rel="noopener">Instagram @kili_gaud</a></span></footer>
 </main>
 </body>
 </html>
