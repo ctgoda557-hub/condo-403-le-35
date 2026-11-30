@@ -10,7 +10,7 @@ import qrcode
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 # Adresse LAN du Mac (IP fixe recommandée dans le routeur). Le QR encode cette URL.
-SITE_URL = "http://192.168.2.160:8000/"
+SITE_URL = "https://ctgoda557-hub.github.io/condo-403-le-35/"
 
 LANGS = [
     ("en", "English"),
