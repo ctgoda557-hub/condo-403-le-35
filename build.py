@@ -363,7 +363,7 @@ def top(code, topic, base, brand=True):
 
 def footer(code):
     u = UI[code]
-    return f'<footer class="foot">{esc(u["thanks"])} &nbsp;·&nbsp; Merci &nbsp;·&nbsp; Gracias<br><span>{esc(u["managed"])}</span></footer>\n</body>\n</html>\n'
+    return f'<footer class="foot">Merci &nbsp;·&nbsp; Thank you &nbsp;·&nbsp; Gracias<br><span>{esc(u["managed"])}</span></footer>\n</body>\n</html>\n'
 
 
 def render_root():
@@ -416,7 +416,6 @@ def render_topic(code, topic):
     b = "../"
     out = [top(code, topic, b), '<main class="wrap">']
     out.append('')
-    out.append(f'<p><a class="backlink" href="index.html">← {esc(u["back"])}</a></p>')
     out.append('<p class="site-name">Condo 403 - Le 35 Résidence urbaine</p>')
     out.append(f'<h1>{esc(d["name"])}</h1>')
     if d.get("intro"):
@@ -448,7 +447,7 @@ def render_topic(code, topic):
     if d.get("poster"):
         out.append(poster_html)  # l'image vient après les informations
     out.append(f'<nav class="backbar"><a class="backlink" href="index.html">← {esc(u["back"])}</a>'
-               f'<span>{esc(u["thanks"])} · Merci · Gracias</span></nav>')
+               f'<span>Merci · Thank you · Gracias</span></nav>')
     out.append("</main>")
     return head(code, f'{d["name"]} · Condo 403 - Le 35', b) + "\n".join(out) + "\n" + footer(code)
 
